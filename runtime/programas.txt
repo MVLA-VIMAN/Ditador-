@@ -1,0 +1,1623 @@
+Formato: CÓDIGO|DESCRIÇÃO. Uma linha por programa. Código = prefixo + número. Famílias: 2 letras + 4 dígitos (ex.: TE0549, VA0077) ou 3 letras (C, P, R) + 3 dígitos (ex.: TEC023, VAC016). O número é único dentro da família (TE, TEC, TEP, TER).
+IN0077|Cadastro de valores de SEDEX
+IN0078|Consulta de valores de SEDEX
+INC075|Cadastro de cidades para fretes e calculos automaticos
+INR076|Consulta/relatorio de cidades para frete de calculo automatico
+TE0001|Cadastro de metas de venda de representante
+TE0021|Cadastro de servicos
+TE0022|Cadastro de transportadoras
+TE0032|Consulta de cadastro de produtos - 1
+TE0034|Consulta/relatorio generica de produtos
+TE0036|Consulta de cadastro de produtos - 2
+TE0043|Cadastro de clientes/fornecedores
+TE0054|Cadastro de planos de pagamento
+TE0070|Relatorio de faturamentos de vendas/cirurgias
+TE0098|Consulta/relatorio de transportadoras
+TE0112|Relatorio de clientes por representante
+TE0123|Alteracao de situacao de clientes/fornecedores
+TE0143|Cadastro de rotas de cliente
+TE0168|Consulta/relatorio de PV por situacao
+TE0172|Consulta/relatorio de produtos com venda protestada
+TE0178|Relatorio de vendas por lote
+TE0235|Relacionamento de plano de saude com cliente
+TE0248|Autorizacao de doacoes/bonificacoes de itens de vale
+TE0276|Relatorio de clientes por cidade/CEP
+TE0278|Digitacao de informacoes de credito de clientes
+TE0290|Consulta/relatorio de produtos provisorios
+TE0311|Alteracao de situacao de PV para nao confirmado
+TE0365|Consulta de LOG de pedido de venda
+TE0386|Relatorio de produtos sem demanda
+TE0388|Relatorio de vendas por cliente/representante
+TE0416|Alteracao de dados de clientes para representante
+TE0418|Alteracao de e-mail de clientes
+TE0424|Impressao de etiqueta/listagem de cliente/fornecedor
+TE0436|Monitoramento de PV aguardando aprovacao de credito
+TE0446|Alteracao de descricao completa do produto em portugues
+TE0450|Consulta/relatorio de produtos por marca
+TE0461|Alteracao de transportadora de pedido de venda
+TE0462|Cadastro de fichas de composicao de conjunto
+TE0486|Relatorio de analise de demanda
+TE0495|Relatorio de vendas por topico/tipo/grupo
+TE0502|Consulta/relatorio de clientes/fornecedores
+TE0527|Autorizacao de cancelamento/devolucao de notas fiscais de saida
+TE0536|Relatorio de vendas por topicos/produtos/clientes
+TE0540|Cadastro de listas de preco de venda
+TE0541|Consulta/relatorio de listas de preco de venda
+TE0543|Monitoramento de clientes provisorios
+TE0544|Cadastro de agendamentos de cirurgia
+TE0545|Consulta de agendamentos de cirurgia
+TE0546|Cancelamento de agendamentos de cirurgia
+TE0551|Consulta/relatorio de vales
+TE0571|Resumo de vendas com abatimentos
+TE0574|Monitoramento de valorizacao de vales
+TE0575|Monitoramento de autorizacao para faturar vales
+TE0581|Alteracao de plano de pagamento/transportadora em PV ja separado
+TE0594|Relatorio de vendas por hospitais/clientes/medicos
+TE0595|Alteracao de dados da cirurgia em vales
+TE0597|Monitoramento de vales aguardando aprovacao de credito
+TE0598|Relatorio de cirurgias realizadas
+TE0601|Digitacao de divisao de vales para valorizacao
+TE0602|Alteracao de mensagem para impressao de vale/pos cirurgico
+TE0603|Cadastro de grupos e tipos de cirurgia
+TE0605|Consulta/relatorio de listas de preco para representante - 2
+TE0616|Consulta de cadastro de produtos
+TE0634|Alteracao de valor em vales ja valorizados
+TE0642|Consulta de estoque interno/externo de produto
+TE0657|Cadastro de convenios
+TE0658|Consulta/relatorio de convenio
+TE0659|Relacionamento de produtos de convenio
+TE0663|Consulta/relatorio de valores diarios de faturamento - 1
+TE0667|Digitacao de observacao para faturistas em PV
+TE0704|Confirmacao de agendamento de cirurgia
+TE0705|Inclusao de instrumentador em vale
+TE0710|Cadastro/consulta de ocorrencias com listas de preco
+TE0712|Alteracao de situacao de produtos para web
+TE0720|Cadastro de representante por medico
+TE0724|Monitoramento de aprovacao/reprovacao de orcamentos
+TE0732|Consulta/relatorio de produtos equivalentes
+TE0733|Alteracao de dados padroes de clientes/fornecedores
+TE0734|Cadastro de planos de saude
+TE0735|Alteracao de lista de preco em planos de saude
+TE0737|Autorizacao de credito de PV por cliente
+TE0763|Consulta de paciente em PV/orcamento de cirurgia
+TE0769|Inclusao de itens para cobranca em vale
+TE0797|Alteracao/consulta de horas cirurgia por instrumentador
+TE0800|Consulta/relatorio de vales aguardando cobranca
+TE0801|Alteracao de vale ja valorizado para convenio
+TE0808|Relatorio de cirurgias por tipo/grupo/medico
+TE0819|Cadastro de grupos de venda/comissao de produto para meta
+TE0836|Consulta/relatorio de produtos nao cadastrados em listas de preco
+TE0844|Consulta/relatorio de Itens de vale com valor alterado
+TE0846|Consulta/inclusao de visitas de representante(CRM)
+TE0847|Inclusao geral de visita de representante(CRM)
+TE0850|Consulta/relatorio de visitas a clientes
+TE0865|Relatorio de vendas por clientes
+TE0867|Consulta/relatorio de resumo de orcamento de cirurgia
+TE0876|Cadastro de perfis de cirurgias/medicos/hospitais/plano saude p/vales
+TE0877|Monitora dados cadastrais invalidos de cliente
+TE0879|Relatorio de cirurgias por plano de saude
+TE0918|Consulta/relatorio de analise de curva ABC de demanda
+TE0920|Consulta/relatorio de analise de curva ABC de estoque
+TE0928|Cadastro de representantes/auxiliares por medico
+TE0933|Tratamento de agendamentos de cirurgia
+TE0934|Consulta de LOG de agendamento de cirurgia
+TE0946|Alteracao de senha de funcionario
+TE0968|Copia de perfil de cirurgia/medico/hospital/plano saude
+TE0980|Digitacao de ocorrencias com agendamento e vale
+TEC103|Consulta simplificada de clientes
+TEC133|Tratamento de PV/orcamento de venda
+TEC261|Consulta de credito antecipado em PV
+TEC300|Liberacao de PV parcial para faturamento/finalizacao
+TEC301|Juncao de PV liberado parcialmente
+TEC342|Consulta de PV completa
+TEC389|Alteracao de forma de cobranca em PV
+TEC419|Reenvio de orcamento por e-mail
+TEC437|Consulta de vendas aguardando autorizacao de credito
+TEC525|Solicitacao de devolucao de notas fiscais de saida
+TEC528|Efetivacao de devolucao/cancelamento de notas fiscais de saida
+TEC557|Solicitacao de cancelamento de notas fiscais de saida
+TEC558|Alteracao de listas de preco
+TEC566|Bloqueio/liberacao de produtos para venda
+TEC695|Consulta completa de cadastro de produtos
+TEC703|Digitacao de orcamento/instrumentador em agendamento
+TEC767|Alteracao de plano de pagamento/tipo de faturamento em PV separado
+TEC821|Consulta/relatorio de grupos de venda/comissao de produto
+TEC863|Cadastro de clientes
+TEC917|Consulta de produtos com entrega recente
+TEP156|Alteracao automatica de representante em cliente
+TEP493|Alteracao de percentual de comissao do grupo do produto
+TER004|Relatorio de estatisticas de venda de PV por UF
+TER008|Consulta/relatorio de metas de venda de representante
+TER055|Relatorio de cadastro de planos de pagamento
+TER072|Conferencia/processamento de ajuste de comissao por meta
+TER096|Relatorio de produtos vendidos na posicao atual do estoque
+TER097|Relatorio de clientes inativos/impressao de etiquetas
+TER101|Relatorio de vendas em moeda
+TER113|Impressao de etiquetas de endereco de clientes/fornecedores
+TER134|Reimpressao de PV
+TER141|Relatorio de posicao de agendamento de cirurgia
+TER163|Reimpressao de orcamento
+TER179|Relatorio de estatistica ABC de saida
+TER197|Relatorio de clientes por data de cadastro
+TER214|Relatorio de finalizacao extra por periodo
+TER215|Relatorio de vendas por representante/estado
+TER221|Relatorio de vendas por fornecedor em moeda
+TER262|Consulta/relatorio de PV com credito antecipado
+TER274|Impressao de envelope com endereco do cliente
+TER275|Relatorio de clientes por situacao
+TER283|Impressao de etiquetas para cliente com base > compra
+TER326|Relatorio de PV confirmado e nao separado
+TER370|Relatorio de estatistica de PV por UF
+TER391|Relatorio mensal de vendas por representante
+TER412|Relatorio de clientes
+TER417|Relatorio de vendas por representante
+TER432|Relatorio de entregas por transportadora
+TER463|Consulta/relatorio de fichas de composicao de conjunto
+TER501|Relacao de produtos e suas imagens
+TER531|Consulta/relatorio de clientes com lista de preco
+TER565|Consulta/relatorio de listas de preco para representantes - 1
+TER604|Consulta/relatorio de tipos de cirurgia
+TER622|Relatorio de eventos com agendamento
+TER627|Consulta/relatorio de PV
+TER629|Consulta/relatorio do calendario de cirurgias agendadas
+TER660|Relacao de PV para cargas
+TER682|Relatorio de estoque de produtos com preco de venda
+TER688|Relatorio de produtos cobrados e nao utilizados
+TER798|Consulta/relatorio de horas de instrumentador em cirurgia
+TER825|Relatorio de vendas por grupo de venda/comissao do produto
+TER873|Consulta/relatorio de correspondencia de produtos entre empresas
+TER878|Relatorio de faturamentos por plano de saude
+TER899|Consulta/relatorio de quantidade vendida por notas fiscais de compra
+TER931|Consulta de historico de itens vendidos por cliente
+TER935|Consulta do historico de itens vendidos por produto
+TER948|Relatorio de produtos nao cobrados em vales
+TER963|consulta/relatorio de valores diarios de faturamento - 2
+TER969|Relatorio de notas fiscais de entrada referente notas fiscais de venda
+VA0005|Relatorio de produtos vendidos por medicos
+VA0014|Geracao de planilha de analise de margens de vendas - 1
+VA0015|Consulta de clientes ativos/inativos por representante
+VA0022|Impressao de listas de preco de venda
+VA0023|Consulta/relatorio de analise de demanda por marca
+VA0028|Consulta de agendamentos por paciente
+VA0030|Chamada de programas para acesso remoto
+VA0033|Atualizacao de listas de preco pelo custo medio
+VA0035|Relatorio de cirurgias com itens utilizados
+VA0039|Relatorio de demanda por vales permanentes
+VA0046|Alteracao de dados padroes de clientes referentes a cobranca
+VA0051|Consulta/relatorio de demanda de produtos
+VA0069|Consulta de historico de conhecimento - sedex
+VA0077|Cancelamento de autorizacao para faturamento de vale
+VA0086|Impressao de envelopes com endereco de cliente
+VA0090|Relatorio de produtos vendidos por NCM
+VA0092|Consulta de perfis de cirurgias/medicos/hospitais/plano saude p/vales
+VA0101|Monitoramento de orcamento/vale/PV aguardando conferencia
+VA0102|Tratamento de vales aguardando conferencia de pos-cirurgico
+VA0107|Relatorio de vendas de produto com ST por UF
+VA0109|Consulta de margem de contribuicao em orcamento
+VA0117|Consulta de produtos x produtos convenio
+VA0127|Geracao de planilha de faturamento de cirurgias para cobranca
+VA0129|Copia/substituicao de orcamentos
+VA0145|Relatorio de produtos faturados por data
+VA0154|Monitoramento de orcamentos de cirurgia aguardando visualizacao
+VA0157|Consulta estatistica de orcamentos e margens de contribuicao
+VA0159|Consulta de ocorrencias com perfis de cirurgia
+VA0165|Cadastro de pessoas fisicas
+VA0169|Cadastro de grupos de medicos
+VA0170|Consulta de grupos de medicos
+VA0171|Cadastro de plano de saude x produtos
+VA0172|Consulta de plano de saude x produtos
+VA0178|Inclusao de texto para faturamento em PV
+VA0188|Cadastro de perfis comerciais de medicos
+VA0189|Consulta de perfis comerciais de medicos
+VA0191|Cadastro de veiculos proprios para transporte
+VA0192|Consulta de veiculos proprios para transporte
+VA0193|Inclusao de veiculo preferencial para motorista/ajudante
+VA0206|Cadastro de especialidades de medicos
+VA0228|Relatorio de cirurgias a faturar/faturadas por representante e medico
+VA0242|Geracao de planilha com dados de cirurgias
+VA0252|Cancelamento de orcamento de cirurgias com adiantamento
+VA0254|Alteracao de vale diario/vale de reposicao para vale de troca em garantia
+VA0260|Relatorio de vendas mensais de produtos por cliente/representante
+VA0262|Geracao de planilha de analise de margens de vendas - 2
+VA0285|Consulta de ocorrencias de vale/agendamento
+VA0293|Inclusao de PV para deposito externo com base em nota fiscal de entrada
+VA0295|Monitoramento especial de agendamento (painel)
+VA0301|Monitoramento de vendas com trocas
+VA0307|Geracao de planilha de curva ABC de vendas
+VA0316|Cadastro de motivos/ocorrencias com agendamento/vale/orcamento
+VA0329|Consulta/relatorio de cirurgias a faturar/faturadas
+VA0330|Transferencia de vales para cobranca (matriz <-> filial)
+VA0334|Geracao de planilha mensal de previsao/faturamento por produto
+VA0341|Inclusao de tipo de descricao de produtos p/NF de cobranca por cliente
+VA0347|Desbloqueio de autorizacao de vales
+VA0348|Geracao de planilha de notas de doacoes
+VA0362|Geracao de planilha com media de dias de faturamento
+VA0365|Relatorio comparativo de valor de venda de lista de preco c/valor de custo
+VA0368|Tratamento de orcamento de cirurgia
+VA0371|Cadastro de regioes
+VA0375|Tratamento de contrato de licitacao
+VA0381|Inclusao de clientes/fornecedores por planilha padrao
+VA0382|Digitacao de divisao de vales para cobranca antecipada
+VA0384|Cadastro de codigo TUSS para produtos
+VA0387|Inclusao de informacao de pedido de compra/empenho p/faturamento de PV/vale
+VA0388|Consulta de relacion.produto utilizado com produto de contrato de licitacao
+VA0390|Relatorio de cirurgias com itens de conjuntos utilizados
+VA0394|Alteracao de dados padroes de clientes referentes a remessa
+VA0398|Inclusao/alteracao de listas de preco por planilha padrao
+VA0411|Tratamento de contratos de clientes para venda futura
+VA0412|Consulta de contratos de clientes de venda futura
+VA0413|Consulta de simulacao de margem de contribuicao de valorizacao
+VA0414|Consulta de clientes ativos/inativos por representante
+VA0416|Inclusao de vales de implantacao (cobranca)
+VA0419|Inclusao de NF de saida para encomenda/conta e ordem de terceiro
+VA0423|Cadastro de armazem geral
+VA0428|Cancelamento de vinculo de orcamento de cirurgia com agendamento
+VA0430|Monitoramento de vales para troca em garantia aguard. autorizacao interna
+VA0431|Consulta de representantes por medicos
+VA0434|Cadastro de motivo para o contato com o cliente
+VA0435|Consulta/alteracao de proxima atividade de contato com o cliente
+VA0437|Consulta/relat. de valores diarios de faturam. por tipo da linha do produto
+VA0448|Geracao de planilha de vales unificados
+VA0450|Relacionamento de vales da mesma cirurgia
+VA0451|Geracao de e-mail com dados dos produtos vendidos no periodo
+VA0452|Relatorio de quantidade orcada por produto / periodo
+VA0453|Tratamento de vales por representante
+VA0454|Alteracao de representante/responsavel de clientes/fornecedores
+VA0455|Relatorio de agendamentos de cirurgia
+VA0456|Cadastro de distribuidores com acesso - Portal de vendas
+VA0458|Cadastro de perfil/observacoes do medico (CRM)
+VA0459|Relatorio de quantidade orcada/utilizada em vale por produto/periodo
+VA0465|Tratamento comercial do cliente
+VA0468|Geracao de planilha de NF de venda de conjunto tipo 4
+VA0469|Geracao de planilha de valores das ultimas vendas
+VA0470|Digitacao de transf.de itens de vale permanente p/vale perman.intermediario
+VA0472|Inclusao de item utilizado para valorizacao antecipada
+VA0473|Monitoramento de valorizacao antecipada de vales
+VA0480|Cadastro de texto para clientes/fornecedores
+VA0481|Alteracao de representante em PV/vale
+VA0485|Cadastro de fichas de composicao de conj.p/orcamento de cirurgia (tipo 7)
+VA0491|Cadastro de procedimentos de convenio
+VA0492|Consulta/geracao de planilha dos procedimentos de convenio
+VA0498|Tratamento de contrato de locacao
+VA0499|Digitacao de aprovacao de produtos de orcamentos de conjunto tipo 7
+VA0500|Tratamento de promocao
+VA0501|Consulta/geracao de planilha de promocao
+VA0502|Consulta/alteracao de proxima atividade de contato com o cliente (Vale)
+VA0503|Consulta/alteracao de proxima atividade de contato com o cliente (Agend.)
+VA0504|Consulta/alteracao de proxima atividade de contato com o cliente (Orcam.)
+VA0507|Encerramento de produto em promocao
+VA0515|Tratamento de contrato de comodato
+VA0517|Geracao de planilha de faturamento de contrato de comodato
+VA0522|Consulta de bonificacao por medico
+VA0523|Cadastro de quantidade de dias para entrega de material
+VA0535|Consulta de anexos de cirurgia
+VA0536|Relatorio/geracao de planilha de posicao de agendamento de cirurgia/vale
+VA0550|Monitoramento de vales aguardando contato pos entrega
+VA0552|Monitoramento de vales de emprestimo aguard. autorizacao interna
+VA0563|Relatorio de cirurgias com itens utilizados 2
+VA0565|Cadastro de equipe medica
+VA0566|Exclusao de PV aguardando confirmacao
+VA0567|Calculo de faixa para medico/equipe medica
+VA0568|Geracao de planilha de lista de preco de convenio com produtos relacionados
+VA0573|Calculo de preco de venda a partir de margem
+VA0578|Monitoramento de agendamentos aguardando confirmacao da instrumentacao
+VA0580|Consulta/relatorio de vales a faturar/faturados - 2
+VA0588|Inclusao de clientes por planilha QAD
+VA0592|Geracao de planilha com valores dos itens de conjunto
+VA0597|Cadastro de codigo produto para convenio regional
+VA0598|Monitoramento de logistica para pre-orcamento (VS|CONNECT)
+VA0601|Cadastro de status para vales/orcamentos
+VA0608|Cadastro de coordenador para comissao em grupo e tipo de cirurgia
+VA0611|Importacao de anexos
+VA0612|Tratamento de anexos diversos
+VA0613|Cadastro de lista de precos default por cliente/plano de saude
+VA0616|Cadastro de classificacao para perfil de cirurgia
+VA0619|Cadastro de representante para grupo de cirurgia + medico
+VA0625|Consulta completa de produto
+VA0632|Tratamento de pedidos de vendas de frente de loja
+VA0639|Digitacao de divisao de vales unificados
+VA0642|Consulta/relatoria de vales a faturar/faturados por representante
+VA0646|Importacao de agendamento do depositante
+VA0647|Transferencia de agendamento para operador logistico
+VA0656|Cadastro de portais comerciais (sem integracao)
+VA0657|Geracao de planilha de demanda - Arthrex
+VA0659|Cadastro de concorrentes de orcamento cirurgico
+VA0660|Consulta de concorrentes de orcamento cirurgico
+VA0663|Cadastro de perfis de cirurgias/medicos/hospitais/plano saude p/orcamentos
+VA0671|Monitoramento de cobranca de retorno simbolico de PV
+VA0676|Impressao especial de pos-cirurgico
+VA0681|Cadastro de mensagem para prazo de entrega
+VA0688|Consulta/relatorio de resumo de cirurgias e faturamento por representante
+VA0694|Monitoramento de pos cirurgico
+VA0703|Geracao de planilha dos perfis/observacoes dos medicos (CRM)
+VA0707|Monitoramento de PV separado aguardando liberacao para faturamento
+VA0711|Monitoramento de agendamento por depositante
+VA0715|Cadastro de grupo de clientes/fornecedores
+VA0717|Monitoramento especial de vales aguardando retorno ao estoque (painel)
+VA0719|Cadastro de medico x produtos
+VA0720|Cadastro de medico x marca de produtos
+VA0724|Relacionamento de especialidades de medicos com grupos de cirurgia
+VA0726|Alteracao de dados de cirurgia em pedido de venda faturado
+VA0740|Tratamento de solicitacao de instrumentador para agendamento de cirurgia
+VA0742|Cadastro de instrumentadores
+VA0748|Geracao de planilha de CMV mensal
+VA0749|Cadastro de setores de cobranca
+VA0754|Consulta de saldo de bonificacao de produtos
+VA0766|Geracao de PV de transferencia de conjunto a partir do estoque segregado
+VA0767|Digitacao de dados de processamento SUS(conforme site da ABRAIDI)
+VA0770|Importacao de registro de consumo com geracao de ROCS
+VA0771|Geracao de planilha de faturamento com producao de representantes
+VA0776|Relatorio de pedidos VIMAN/SAP
+VA0778|Cadastro de medicos
+VA0788|Geracao de planilha de cirurgias com valores
+VA0790|Alter.percentual de reducao de BC de ICMS em PV de venda de imobilizado
+VA0797|Cadastro de tipos de situacao especial de cirurgia
+VA0804|Tratamento de contrato de entrega futura
+VA0805|Consulta de produtos em contrato de entrega futura
+VA0809|Cadastro de tipos de valor de remuneracao de instrumentador
+VA0810|Digitacao de divisao de vales de emprestimo para cobranca/retirada
+VA0821|Tratamento de preparacao de licitacao com concorrentes
+VA0832|Cadastro de modelos de planejamento
+VA0833|Cadastro de planejamentos
+VA0834|Monitoramento de gestao de planejamentos
+VA0837|Cadastro de relacionamento operador logistico x hospital
+VA0844|Cadastro de relacionamento cliente/fornecedor x operacao fiscal
+VAC048|Geracao de copia de PV
+VAC142|Cadastro de produtos equivalentes em preco
+VAC149|Geracao de planilha de dados de clientes/fornecedores
+VAC226|Relatorio de itens utilizados em cirurgia
+VAC234|Alteracao de numero de pedido de compra em PV ja separado
+VAC241|Divisao de PV ja separado pelo estoque
+VAC283|Geracao de planilha de situacao de lotes em Vales/PV
+VAC298|Consulta de orcamento aguardando autorizacao do departamento comercial
+VAC331|Importacao de vales para cobranca (matriz <-> filial)
+VAC366|Transferencia automatica de medicos para representante parametrizado
+VAC386|Tratamento de orcamento de cirurgia para verificacao de preco
+VAC524|Alteracao de dados de cirurgia em vales faturados
+VAC741|Cadastro de motivo de nao aceite/desistencia do instrumentador
+VAR043|Relatorio comparativo de vendas
+VAR074|Relatorio de vendas por topico
+VAR082|Relatorio de vales em valorizacao por topico
+VAR219|Relatorio de cirurgias de nota fiscal especifica
+VM0132|Download de instalador THINCLIENT
+TE0003|Consulta/lista do consumo de produtos
+TE0005|Consulta/relatorio de relacionamento de conjunto
+TE0025|Relatorio de cadastro de tipos/grupos e moedas
+TE0037|Alteracao de localizacao de produtos
+TE0049|Consulta de produtos por localizacao
+TE0092|Relatorio de retirada de vales
+TE0114|Relatorio de produtos com estoque abaixo do minimo
+TE0189|Consulta de saldo de produto em deposito externo
+TE0233|Relatorio/geracao de planilha de produtos/lotes
+TE0239|Relatorio de lote de produto por localizacao
+TE0286|Extrato de movimentos de estoque
+TE0316|Separacao de produtos nao conforme p/conserto externo/troca em garantia
+TE0319|Consulta/relatorio de remessas de conserto/troca em garantia
+TE0325|Consulta/regularizacao de reserva de produto
+TE0350|Relatorio de movimentos no estoque
+TE0439|Alteracao de peso de produto
+TE0448|Cadastro de marcas de produto
+TE0449|Consulta/relatorio de marcas de produto
+TE0464|Inclusao de ordem de montagem de conjuntos
+TE0466|Cancelamento de ordem de montagem de conjunto
+TE0468|Consulta/relatorio de ordem de montagem de conjunto
+TE0509|Monitoramento de separacao de PV pelo estoque
+TE0548|Monitoramento de separacao de vales
+TE0549|Monitoramento de impressao de vales
+TE0550|Cancelamento de vales
+TE0553|Monitoramento de entrega de vales
+TE0554|Monitoramento de retirada de vales
+TE0555|Monitoramento de pre-conferencia de vales retirados
+TE0556|Monitoramento de retorno de vales ao estoque
+TE0563|Monitoramento de produtos provisorios
+TE0573|Alteracao da ordem de ficha de composicao de conjunto
+TE0578|Monitoramento de reposicao de conjuntos em vales retornados
+TE0579|Reimpressao de vales
+TE0611|Devolucao para o estoque de itens utilizados em vales
+TE0612|Digitacao de estoque minimo de produtos
+TE0617|Consulta/relatorio de vales permanentes a recompor
+TE0625|Monitoramento de alteracao de dados em vale
+TE0685|Consulta/relatorio de utilizacao final de lotes
+TE0697|Cadastro de codigo de barras de produtos
+TE0700|Solicitacao de alteracao em vales nao entregues
+TE0711|Cancelamento de retirada de vale
+TE0736|Relatorio de vales com dados de entrega/retorno
+TE0743|Relatorio de analise de tempo de processo de vale
+TE0745|Digitacao de texto especial em item de vale
+TE0752|Relatorio de itens de vale para verificacao
+TE0758|Pesquisa de texto especial em itens de vale
+TE0793|Exclusao de relacionamentos entre vales
+TE0807|Consulta de localizacao de conjunto
+TE0818|Alteracao de situacoes de produto
+TE0845|Cons./relat.analit.de vales a retornar
+TE0848|Comparacao de ficha de composicao de conjunto
+TE0849|Rastreabilidade de lote por produtos
+TE0855|Consulta/relatorio de produtos utilizados em vale
+TE0859|Consulta/relatorio de lotes em conjunto
+TE0862|Consulta/relatorio de produtos aguardando retorno obrigatorio
+TE0898|Geracao de planilha de estoque interno/externo
+TE0932|Rastreabilidade de produtos por Lote
+TE0945|Consulta/impressao de etiquetas de produto com lote
+TE0952|Inclusao de vales pelo perfil
+TE0961|Cadastro de topico/tipo/grupo de produtos
+TE0982|Geracao de planilha para conferencia de vale permanente
+TE0991|Solicitacao de produtos para consumo
+TE0992|Aprovacao/reprovacao de solicitacao de produto para consumo
+TEC006|Cadastro de relacionamento de conjuntos
+TEC023|Cadastro de produtos
+TEC258|Digitacao de entrada para ajuste de estoque
+TEC259|Digitacao de saida para ajuste de estoque
+TEC292|Confirmacao de entradas no estoque
+TEC297|Digitacao de separacao de PV
+TEC310|Retorno de PV ja separado ao estoque
+TEC323|Movimentacao de estoque por transferencia de codigo de produto
+TEC465|Separacao de ordem de montagem de conjuntos
+TEC524|Cadastro de produtos equivalentes
+TEC547|Inclusao de vales
+TEC570|Consulta de LOG de vale
+TEC587|Digitacao de desmontagem de conjunto
+TEC632|Cadastro de produtos provisorios
+TEC636|Inclusao de itens utilizados em vales retornados
+TEC641|Alteracao de composicao de conjunto (tipo 5 e 6)
+TEC683|Consulta/relatorios de lotes de produtos e suas utilizacoes
+TEC699|Cadastro de fichas de composicao de conjunto tipo 4
+TEC746|Conferencia de PV separado para entrega de notas fiscais expressas
+TEC747|Consulta de PV conferido para entrega de notas fiscais expressas
+TEC762|Inclusao de localizacao para produto nao conforme
+TEC781|Tratamento de contagem de estoque
+TEC782|Consulta de PV aguardando produtos
+TEC835|Alteracao de quantidade base/a recompor em vale permanente
+TEC993|Separacao de produtos para consumo pelo estoque
+TEC995|Digitacao de contagem ciclica de estoque
+TEP102|Alteracao de fornecedores e tipo/grupo de produto
+TEP174|Alteracao de dados de cadastro dos produtos
+TEP970|Impressao de etiquetas de produtos de vales retornados
+TER010|Relatorio de demanda por notas fiscais/mais vendidos
+TER053|Relatorio de saldo real mensal
+TER124|Relatorio de produtos com estoque insuficiente
+TER142|Relatorio de rastreabilidade de produto
+TER180|Extrato de movimentos de estoque
+TER234|Reimpressao de etiqueta referente a volume
+TER331|Relatorio de lotes de itens complementares em vale
+TER351|Relatorio de produtos com reserva para compra
+TER606|Relatorio de ultimas compras por produto
+TER687|Consulta/relatorio de etiqueta de lote
+TER698|Consulta/relatorio de codigo de barras de produto
+TER702|Impressao de etiqueta de lote de produtos
+TER826|Relatorio de produtos em vale de emprestimo
+TER866|Consulta/relatorio de produtos com devolucao obrigatoria
+TER869|Relatorio de lotes de vale para conferir retorno
+VA0038|Inclusao de vale especial
+VA0053|Consulta de produtos em quarentena
+VA0064|Relatorio de movimentos de produto por vale
+VA0070|Tratamento de vales aguardando remanejamento
+VA0071|Consulta/relatorio de estoque interno/externo por lotes
+VA0083|Transferencia de itens/unificacao de conjuntos tipo 5
+VA0091|Consulta de vales com remanejamento
+VA0097|Alteracao de data prevista para retirada de vales
+VA0098|Consulta de itens de vale com estoque abaixo do minimo
+VA0103|Relacionamento de conjuntos p/cirurgia(tipo 9) c/conjuntos modelo(tipo 4)
+VA0119|Geracao de planilha de fichas de composicao de conjuntos
+VA0124|Consulta de movimentos de estoque de produto
+VA0126|Cadastro de linhas de produto
+VA0131|Digitacao de busca/perda de itens em vale
+VA0132|Monitoramento de vales aguardando verificacao de busca/perda de itens
+VA0135|Consulta de busca/perda de itens em vale
+VA0174|Digitacao de transferencias de estoque disponivel/segregado
+VA0175|Consulta/relatorio de produtos em estoque segregado
+VA0230|Alteracao de tipo de conjunto
+VA0243|Tratamento de notas fiscais de entrada aguard.informar validade em lotes
+VA0244|Impressao de etiquetas para acompanhamento de produtos
+VA0248|Recebimento de produtos para troca
+VA0250|Tratamento de inventarios aguardando informar validade
+VA0256|Impressao de etiquetas com texto digitado
+VA0258|Envio de troca em garantia
+VA0263|Alteracao de grupo de venda em produto/conjunto
+VA0264|Consulta de controle de impressao de etiquetas de produtos
+VA0265|Geracao de planilha de lista de produtos por CST de ICMS
+VA0269|Geracao de planilha de produtos com lotes disponiveis
+VA0275|Conferencia de deposito externo
+VA0276|Contagem de estoque segregado
+VA0282|Inclusao de topico/tipo/grupo de produtos
+VA0287|Confirmacao de retorno de consertos/trocas em garantia em estoque
+VA0291|Geracao de planilha com estoque externo por cliente e produto
+VA0294|Impressao de etiquetas de acompanhamento por nota fiscal
+VA0296|Alteracao do tipo de remessa dos produtos
+VA0299|Desbloqueio de conjuntos
+VA0309|Alteracao de indicadores de notas fiscais de remessa em vales
+VA0310|Cancelamento de entrega de vale
+VA0332|Geracao de planilha de fluxo de estoque por produto
+VA0343|Cancelamento de utilizacao de itens de vales de consumo - VR
+VA0350|Liberacao de vale para valorizacao/autorizacao
+VA0355|Geracao de planilha com movimentacoes de vale permanente
+VA0374|Geracao de planilha com estoque interno/externo de conjuntos tipo 5
+VA0378|Inclusao de produtos por planilha padrao
+VA0389|Monitoramento de transferencia de estoque
+VA0401|Geracao de planilha de movimentacao de lotes
+VA0402|Impressao de etiqueta de lote de produtos por ROE
+VA0404|Geracao de planilha com codigos de barras de produtos
+VA0405|Cancelamento de vinculo de vale de retirada com vale de recomposicao
+VA0410|Consulta de conjuntos completos/incompletos
+VA0424|Consulta de vales de cirurgia de armazem
+VA0427|Alteracao de vale diario entregue para vale permanente
+VA0436|Consulta/relatorio de itens faltantes em conjuntos
+VA0440|Relatorio de posicao atual de estoque com custo
+VA0443|Geracao de planilha com quantidade estoque interno / externo
+VA0444|Geracao de planilha de saldo de produto em vale com lote / nota fiscal
+VA0445|Relatorio de entrada no estoque por contagem de inventario
+VA0446|Relatorio de saida no estoque por contagem de inventario
+VA0449|Consulta de itens disponiveis/faltantes de PVs confirmados
+VA0463|Monitoramento para analise de logistica de vales
+VA0479|Monitoramento de retorno de vales para cobranca antecipada
+VA0486|Cadastro de fichas de composicao de conjunto (exceto tipo 7)
+VA0490|Emissao de etiqueta termica para identificacao de gaveteiro
+VA0496|Liberacao/bloqueio de produto por empresa
+VA0497|Transferencia de produtos entre matriz/filial (SCP)
+VA0511|Monitoramento de vale aguardando verificacao de itens nao separados
+VA0518|Cadastro de matriz digitalizada de conjunto tipo 4
+VA0519|Consulta de matriz digitalizada de conjunto tipo 5
+VA0531|Tratamento de viagem para entrega/retirada de vales
+VA0533|Confirmacao de vales para viagem do motorista
+VA0539|Conferencia de vales externos
+VA0540|Consulta/relatorio de fichas de composicao de conjunto com custo medio
+VA0541|Impressao de etiqueta para cartao de paciente
+VA0542|Geracao de planilha de custo de produtos em vales externos
+VA0544|Alteracao da quantidade de dias para revisao de conjuntos
+VA0545|Consulta/geracao de planilha de produtos em conjuntos e suas NF de entradas
+VA0546|Monitoramento de revisao de conjuntos
+VA0547|Consulta de revisoes de conjuntos
+VA0548|Alteracao de produto normal para provisorio
+VA0554|Tratamento de vales diarios emergenciais
+VA0555|Devolucao de itens ao estoque de vales nao entregues
+VA0560|Montagem de conjunto com base em NF entrada
+VA0562|Digitacao de transferencia de itens de vale pulmao p/vale permanente
+VA0564|Consulta de transferencia de itens de vale pulmao p/vale permanente
+VA0589|Inclusao de produtos por planilha QAD
+VA0591|Tratamento de codigo de barras GTIN do fabricante do produto
+VA0602|Geracao de planilha de produtos nao conformes em vales retornados
+VA0610|Estorno de cancelamento de vales aguardando retorno ao estoque
+VA0617|Consulta divergencia entre conferencia antecipada e ret.de vale ao estoque
+VA0618|Monitoramento de conferencia antecipada de vales
+VA0622|Cadastro de perfil para leitura de codigo de barras GS1 (EAN128)
+VA0626|Conferencia de confirmacao de entradas no estoque
+VA0636|Montagem de conjunto com base em NF de retorno
+VA0641|Consulta de movimentacao de vale permanente (VP)
+VA0648|Impressao de etiqueta de lote de produtos por nota fiscal de retorno
+VA0653|Tratamento de vale diario de reserva de equipamento de cirurgia
+VA0654|Consulta de remanejamento de vale diario
+VA0655|Consulta completa de posicao de estoque
+VA0672|Geracao de planilha de entregas de vales/PV
+VA0677|Estorno de retorno de vale ao estoque
+VA0678|Tratamento de pedidos do depositante
+VA0680|Geracao de planilha de vales diarios com representante
+VA0684|Tratamento de itinerarios para entrega/retirada de vales
+VA0685|Consulta de itinerarios de entrega/retirada de vales
+VA0689|Geracao de planilha de totais de produtos por tipo de movimento
+VA0701|Cancelamento de consumo de item informado pelo operador logistico
+VA0702|Geracao de planilha de posicao do estoque/a faturar com lote
+VA0721|Consulta de movimentos de lotes em cirurgias ja realizadas
+VA0722|Verificacao de situacao de produtos em inventario de vale permanente
+VA0723|Consulta disponibilidade de conjuntos
+VA0725|Inclusao de vales de implantacao (remessa)
+VA0730|Inclusao/alteracao de localizacao de lote por NF de retorno/produto
+VA0744|Consulta/relatorio de mapa de distribuicao
+VA0750|Alteracao de data/hora de entrega/retirada de vale
+VA0751|Cancelamento/estorno de formulario emitido ao operador logistico
+VA0756|Consulta de saldo de troca de produtos em garantia
+VA0758|Consulta de produtos enviados/utilizados por agendamento
+VA0760|Relatorio grafico de posicao de estoque com informacao de lotes de terceiros
+VA0762|Cadastro de cliente/fornecedores p/listagem de lote na tag xPed
+VA0772|Geracao de planilha de movimentacao de conjuntos
+VA0773|Monitoramento de separacao de vales por depositante
+VA0779|Impressao/planilha de Lista de Controle Especial de Medicamentos
+VA0782|Monitoramento de impressao de vales por depositante
+VA0783|Divisao de conjuntos(tipo 5 e 6)
+VA0794|Geracao de planilha de lotes utilizados em vale
+VA0795|Requisicao de produtos do estoque segregado
+VA0796|Separacao de requisicao de produtos do estoque segregado
+VA0802|Monitoramento de vale diario aguardando produtos de terceiro
+VA0813|Tratamento de reserva de conjunto em vale
+VA0815|Tratamento de contagem completa do estoque
+VA0816|Digitacao de contagem completa do estoque
+VA0817|Geracao de planilha de vales com registro de consumo por periodo
+VA0818|Tratamento de devolucao de itens perdidos para depositante
+VA0819|Entrada de devolucao de itens perdidos no operador logistico
+VA0827|Tratamento de rastreamento de equipamento via Tracking System
+VA0829|Impressao de etiqueta por localizacao
+VA0839|Alteracao de descricao de produtos por planilha
+VA0840|Consulta de produtos consignados
+VA0999|Impressao de etiqueta de lote em estoque segregado
+VAC016|Digitacao de contagens de estoque ciclico
+VAC026|Alteracao de localizacao de produtos com coletor
+VAC042|Geracao de planilha de dados do cadastro de produtos
+VAC081|Transferencia de vale diario para situacao 40
+VAC085|Implantacao de saldo de produto/lote em conjuntos tipo 5
+VAC087|Separacao de ordem de montagem de conjuntos para montagem de KIT (tipo 8)
+VAC137|Alteracao de data de cirurgias/previsao para retirada
+VAC199|Montagem automatica de conjuntos
+VAC205|Digitacao de contagem para conferencia de conjunto
+VAC210|Digitacao de contagem em inventario
+VAC216|Relatorio de lotes e origens de itens de notas fiscais de devolucao
+VAC266|Alteracao de vale de emprestimo aguardando valorizacao para vale diario
+VAC281|Geracao de planilha com estoque inter/externo por lote individual
+VAC373|Impressao de etiqueta de lote de produtos por nota fiscal de entrada
+VAC532|Alteracao de vale permanente entregue/ag.retorno para vale diario
+VAC627|Geracao de planilha de saldo fisico mensal
+VAC633|Impressao de etiqueta de lote de produtos por nota fiscal de saida
+VAC634|Emissao de etiqueta de produtos por conjunto
+VAC649|Cadastro de conjuntos
+VAC693|Separacao de pedidos de depositantes
+VAC727|Cadastro de materiais de apoio
+VAC731|Inclusao/alteracao de localizacao de lote por nota fiscal de entrada
+VAC732|Inclusao/alteracao de localizacao de lote por ROE
+VAP575|Inclusao de ficha de composicao de conjuntos tipo 4 e 7 por planilha
+VAR067|Relatorio de conjuntos
+VAR089|Impressao de fichas de composicao de conjunto para contagem
+VAR110|Relatorio de produtos com segunda descricao
+VAR113|Relatorio de saldo fisico mensal de produtos de terceiros em nosso poder
+VAR133|Relatorio de produtos com unidades disponiveis por lote
+VAR155|Impressao de etiquetas de volume
+LF0542|Cadastro de mercadorias para uso e consumo/imobilizado (sem movimento)
+LF0543|Digitacao de entrada de mercadorias p/uso e consumo/imobilizado (s/mov.)
+TE0047|Relatorio de pedidos de compra em aberto
+TE0050|Relatorio de pedidos de compra por fornecedor
+TE0074|Consulta de pedidos de compra por fornecedor
+TE0081|Relatorio de sugestoes de compra
+TE0288|Relatorio de sugestoes de compras mensais
+TE0423|Consulta de entradas por produto
+TE0452|Cadastro de ramo de fornecedores
+TE0532|Solicitacao de produtos ao departamento de compra
+TE0580|Consulta/relatorio de fornecedores e seus ramos
+TE0619|Inclusao de propostas de compra
+TE0669|Solicitacao de devolucao de notas fiscais de compra
+TE0787|Relatorio de pedidos de compra por recebimento
+TE0796|Monitoramento de entradas aguardando autorizacao
+TE0805|Transferencia de fornecedores entre ramos
+TE0872|Relacionamento de produtos de fornecedor
+TE0884|Alteracao de custo medio em produtos
+TE0885|Monitoramento de pedidos de compra aguardando aprovacao
+TE0887|Monitoramento de pedidos de compra pendentes
+TE0889|Consulta de pedidos de compra aguardando autorizacao/autorizado
+TEC020|Tratamento de pedidos de compra
+TEC041|Consulta de pedidos de compra
+TEC048|Digitacao de entrada de notas fiscais
+TEC051|Consulta de pedido de compra por produto
+TEC136|Consulta simplificada de fornecedores
+TEC340|Estorno de movimentos de entrada de notas fiscais
+TEC472|Geracao de pedido de compra por e-mail
+TEC864|Cadastro de fornecedores
+TEC922|Digitacao de notas fiscais de importacao
+TER042|Relatorio de pedidos de compra
+TER095|Consulta/relatorio de tributacao de produtos
+TER260|Consulta/relatorio de imagem de notas fiscais de entrada
+TER483|Relatorio de compras por topico/tipo/grupo
+TER576|Impressao de pedido de compra em atraso
+TER811|Relatorio sintetico de compras por fornecedor
+TER923|Relatorio de pedidos de compra inseridos no mes
+VA0008|Monitora primeira aprovacao da proposta de compra
+VA0009|Monitora segunda aprovacao da proposta de compra
+VA0052|Relatorio de ultimas compras por produto
+VA0072|Digitacao de devolucao de notas fiscais para fornecedor
+VA0073|Alteracao de dados padroes de fornecedor
+VA0079|Relatorio de itens utilizados para compra
+VA0121|Relatorio de notas fiscais de entrada
+VA0140|Relatorio de analise de tempo de produtos em estoque
+VA0158|Atualizacao de valores de reposicao pela lista de precos
+VA0221|Tratamento de INVOICE
+VA0223|Tratamento de licencas de importacao - LI
+VA0224|Tratamento de declaracoes de importacao - DI
+VA0232|Tratamento de importacao
+VA0277|Definicao de tipo de leitura de codigo de barras por fornecedor
+VA0286|Digitacao de notas fiscais de retorno de conserto/troca em garantia
+VA0346|Relatorio analitico de custos de importacao
+VA0364|Divisao de pedido de compra
+VA0425|Relatorio de analise de tempo dos pedidos de compra (lead-time)
+VA0429|Geracao de planilha de devolucoes de entradas (compras/outras)
+VA0441|Monitoramento de sugestao de compra
+VA0447|Geracao de planilha para analise de estoque com demanda
+VA0466|Monitoramento de pedidos de compra aguardando pre-aprovacao
+VA0484|Monitoramento de fornecedores provisorios
+VA0512|Monitoramento de propostas de compra
+VA0537|Geracao de planilha de curva ABC referente a entrada
+VA0571|Consulta/alteracao de proxima atividade de contato com o fornecedor
+VA0581|Cadastro de listas de preco de compra
+VA0582|Consulta/relatorio de listas de preco de compra
+VA0583|Impressao de listas de preco de compra
+VA0629|Geracao de planilha analitica de pedidos de compra
+VA0631|Relatorio de sugestao de compra com curva ABC
+VA0635|Processamento de calculo automatico de estoque minimo de produtos
+VA0661|Monitoramento de sugestao de compra - 2
+VA0763|Relacionamento de marca X fornecedor para autorizacao de download de XML
+VA0768|Cadastro de fornecedores com integracao com ALCON
+VAC420|Digitacao de notas fiscais de importacao - TRADE
+VAR200|Geracao de planilha com resumo de titulo a pagar/pedido de compra
+TE0202|Alteracao de registros ANVISA/NCM em produtos
+TE0380|Digitacao de transferencias de estoque disponivel/nao conforme
+TE0473|Relatorio de lotes utilizados para fornecedor
+TE0672|Consulta/relatorio de registros ANVISA de produtos
+TE0810|Cadastro de nao conformidades e ocorrencias com vale/agendamento/orcamento
+TE0812|Monitoramento de entrada aguardando inspecao tecnica
+TE0813|Consulta/relatorio de produtos por validade de lote
+TE0814|Consulta/relatorio de produtos por validade do registro ANVISA
+TE0815|Consulta/relatorio de fornecedores/clientes por validade de licenca
+TE0820|Monitoramento de entrada com inspecao tecnica
+TE0822|Consulta/relatorio de registro de inspecao tecnica
+TE0852|Consulta/relatorio de ROE/RNC
+TE0971|Consulta/relatorio de produtos nao conforme
+TEC686|Cadastro de dados para etiqueta ANVISA
+TEC831|Alteracao de historico de ocorrencia com estoque
+TEC888|Alteracao de lote de produtos
+TEC955|Alteracao de data de validade em lote
+TER817|Consulta/relatorio de cadastro de nao conformidade
+VA0024|Cadastro de observacoes/ocorrencias para manutencao preventiva
+VA0025|Cadastro de manutencoes preventivas de equipamentos
+VA0049|Tratamento de manutencoes preventivas de equipamentos
+VA0055|Retirada de produtos da quarentena
+VA0058|Cadastro de registros ANVISA por fornecedor
+VA0059|Consulta/relatorio de registros ANVISA por fornecedor
+VA0063|Cadastro de modelos para gestao de qualidade no receb. de materiais
+VA0134|Individualizacao de lotes de produtos
+VA0173|Consulta/relatorio de produtos em nao conformidade com valor
+VA0202|Cadastro de modelos para gestao de qualid.de separacao/retorno de vale
+VA0203|Monitoramento de vales aguard.gestao de qualid.no retorno de materiais
+VA0204|Consulta de qualidade de separacao/retorno de vales
+VA0214|Tratamento de planos de acao corretiva
+VA0217|Consulta de rastreabilidade de distribuidor
+VA0220|Consulta de planos de acao corretiva
+VA0222|Cadastro de registros ANVISA
+VA0233|Tratamento de vales aguardando inspecao tecnica
+VA0246|Digitacao de rastreabilidade de distribuidores
+VA0257|Consulta sintetica de saidas de produtos com vencimento dos lotes
+VA0270|Transferencia/divisao de lotes de produtos
+VA0305|Consulta de vales com inspecao tecnica
+VA0306|Alteracao de data de validade em lote por selecao
+VA0315|Cadastro de nao conformidades
+VA0318|Tratamento de itens retornados de vale em quarentena
+VA0319|Cadastro de nao conformidade de quarentena de vales
+VA0326|Consulta de gestao de qualidade do recebimento de materiais
+VA0338|Inclusao de revisao para etiquetas ANVISA
+VA0356|Monitoramento de inspecao tecnica com envio de produtos p/quarentena
+VA0357|Consulta de inspecao tecnica com envio de produtos para quarentena
+VA0367|Inclusao de serial number em lote fabricante (NAGOR)
+VA0392|Alteracao de dados do Registro ANVISA de produto
+VA0396|Consulta estatistica de nao conformidade
+VA0406|Cadastro de registro de temperatura/umidade
+VA0418|Cadastro de locais para registro de temperatura
+VA0476|Geracao de planilha de lotes utilizados por fornecedor - Leiaute VIMAN
+VA0478|Geracao de planilha de lotes utilizados
+VA0508|Monitoramento de pedidos de compra aguardando aprovacao da qualidade
+VA0538|Geracao de planilha de apoio de itens utilizados de terceiros
+VA0558|Geracao de planilha de controle de inspecao tecnica de entradas
+VA0569|Alteracao de Registro ANVISA por lote fabricante em NF de entrada
+VA0593|Alteracao de indicador de quantidade permitida para lote
+VA0607|Monitoramento de conjuntos de vales retornados aguardando verificacao
+VA0623|Alteracao de dados de licencas de cliente/fornecedor
+VA0651|Tratamento de anexos de lotes de produtos
+VA0695|Cadastro de tipos de laudos/documentos
+VA0696|Relacionamento de laudo com a prestacao de servico
+VA0697|Consulta/geracao de planilha de validade de laudos
+VA0714|Anonimizacao/pesquisa de dados pessoais de paciente
+VA0728|Geracao de rastreabilidade para nova unidade de produto
+VA0799|Tratamento de registro ANVISA por produto + grupo e tipo de cirurgia
+VA0836|Cadastro de DCB - Denominacao Comum Brasileira
+VA0998|Relacionamento de lotes sem origem com notas fiscais de entrada
+VAC040|Sucateamento de produtos nao conforme sem emissao de nota fiscal
+VAC100|Inclusao de lote em itens de conjunto tipo 5
+VAC104|Alteracao de codigo de nao conformidade em ROE
+VAC168|Inclusao de controle de validade em produtos
+VAC176|Transferencia de produtos nao conforme para vales permanente
+VAC177|Transferencia de produtos nao conforme para estoque segregado
+VAC225|Consulta/Relatorio de registros ANVISA
+VAC231|Inclusao/alteracao de data de fabricacao em lotes
+VAC249|Inclusao de lotes para utilizacao em troca em garantia
+VAR302|Relatorio de lotes utilizados por registro ANVISA
+BC0032|Digitacao de autorizacao de pagamento eletronico
+BC0500|Informa dados adicionais para pagamento de concessionarias/outros tributos
+BC0501|Digitacao de assinatura eletronica
+BC0502|Reemissao listagem de processamento de retorno de cobranca
+BCC002|Cadastro de carteira do BC - Contas a receber
+BCC009|Padronizacao de carteira de trabalho BC - Contas a receber
+BCC011|Cadastro de carteiras do BC - Contas a pagar
+BCP007|Preparacao de retorno de cobranca eletronica
+BCP016|Preparacao de retorno de pagamento eletronico
+BCR003|Consulta/relatorio de carteiras do BC - Contas a receber
+BCR006|Preparacao de remessa de cobranca eletronica
+BCR012|Consulta/relatorio de carteiras do BC - Contas a pagar
+BCR013|Preparacao de remessas de pagamento eletronico
+CF0002|Consulta/relatorio de contas de custo
+CF0005|Consulta/relatorio de grupos de custo
+CF0007|Consulta/relatorio de centros de custo
+CF0008|Inclusao/alteracao de movimento do custo
+CF0013|Consulta de totais de contas de custo
+CF0020|Cadastro de orcamento para custo gerencial
+CF0023|Comparativo de custo gerencial orcado x realizado
+CF0025|Cadastro de perfis para lancamentos de custos gerenciais
+CF0027|Consulta/relatorio de custos por periodo
+CF0500|Combinacao permitida para lancamento de custo
+CF0502|Cadastro de custos gerenciais
+CF0507|Consulta de custos por conta sintetica
+CF0509|Alteracao de contas sinteticas em contas de custo
+CF0510|Consulta/relatorio de custos por periodo
+CF0511|Consulta de perfil por grupo/centro/conta de custo
+CFC024|Alteracao de grupos, centros e contas de custo
+CFR021|Consulta/relatorio de custo gerencial orcado
+CFR026|Consulta de perfis para lancamentos de custo gerencial
+CFR029|Consulta/relatorio custo gerencial orcado/realizado (conta sintetica)
+INC039|Cadastro de tipos de boletos bancarios
+TE0017|Cadastro de indices de moeda
+TE0018|Cadastro de moedas
+TE0044|Cadastro de caixas/bancos
+TE0045|Cadastro de tipos de movimento de caixa
+TE0164|Tratamento de informacao de protesto
+TE0165|Tratamento de duplicatas a receber manuais
+TE0186|Digitacao de movimento de caixa
+TE0188|Consulta/relatorio de tipos de movimento de caixa
+TE0190|Consulta/relatorio de cheques e cartoes
+TE0191|Relatorio/geracao de planilha de movimentos de caixa
+TE0198|Relatorio de extratos de clientes
+TE0200|Cadastro de local de cobranca/natureza da operacao bancaria
+TE0247|Consulta/relatorio de duplicatas e titulos
+TE0249|Consulta/relatorio de previsao de fluxo de caixa
+TE0251|Solicitacao de prorrogacao de duplicatas a receber
+TE0253|Estorno de recebimento de duplicata
+TE0295|Impressao de cheques avulsos
+TE0348|Consulta de duplicatas por cliente/numero de boleto
+TE0375|Alteracao de perfil para custos em fornecedor
+TE0396|Monitoramento de autorizacao de prorrogacao de duplicata
+TE0397|Consulta/relatorio de prorrogacoes de duplicatas/titulos/cheques
+TE0398|Solicitacao de prorrogacao de cheques
+TE0399|Autorizacao de prorrogacao de cheques
+TE0403|Digitacao de prorrogacao de titulos a pagar
+TE0406|Movimentacao de titulos a pagar por carteira
+TE0408|Cadastro de dados para pagamento eletronico em titulo
+TE0433|Unificacao/Desunificacao de titulos para pagamento eletronico
+TE0456|Digitacao de negociacao de duplicatas a receber
+TE0457|Consulta de negociacao de duplicatas a receber
+TE0474|Cadastro de tipos de movimento de conta corrente comissao
+TE0475|Consulta/relatorio de tipos de movimento de conta corrente comissao
+TE0476|Digitacao de movimento de c/c comissao
+TE0477|Consulta/relatorio de c/c comissao de representante - 1
+TE0478|Consulta/relatorio de c/c comissao de representante - 2
+TE0480|Consulta/relatorio de c/c comissao de representante - 3
+TE0484|Preparacao de remessa de cobranca eletronica
+TE0489|Alteracao do parcelamento de titulo a pagar
+TE0491|Extrato de movimentos analiticos de caixa
+TE0496|Movimentacao de duplicata por carteira
+TE0514|Consulta de extrato de clientes
+TE0569|Consulta/relatorio de c/c comissao de representante - 4
+TE0613|Consulta/relatorio de duplicatas em aberto por representante
+TE0615|Consulta/relatorio de titulos a pagar em moeda
+TE0620|Alteracao de valores de desconto em duplicatas
+TE0621|Consulta/relatorio de comissao em duplicatas recebidas
+TE0624|Inclusao de faturas a pagar
+TE0649|Extrato de c/c provisao de marketing
+TE0650|Alteracao de parcelamento de duplicatas a receber
+TE0692|Relatorio de duplicatas por cliente
+TE0707|Relacionamento de caixa com carteira
+TE0708|Consulta/relatorio de relacionamentos de caixa e carteira
+TE0713|Cadastro de classes de provisao de marketing
+TE0719|Digitacao de classes de provisao de marketing
+TE0725|Digitacao de provisao de marketing/comissao de representante
+TE0748|Consulta/relatorio de c/c comissao de representante - 5
+TE0750|Geracao de extrato de clientes/fornecedores
+TE0753|Consulta/relatorio de retencoes em titulos a pagar
+TE0759|Digitacao de provisao de marketing/comissao de representante
+TE0777|Consulta/relatorio de c/c comissao de representante - 6
+TE0809|Estorno de pagamento de titulo
+TE0824|Consulta/exclusao de negociacao de duplicatas a receber
+TE0883|Relatorio de resumo de movimentos de caixa
+TE0905|Impressao de cartas de cobranca
+TE0915|Relatorio de razao auxiliar do contas a receber
+TE0929|Cadastro de grupo e subgrupo para estatistica de movimento
+TE0987|Consulta/relatorio de cadastros de caixa
+TE0998|Tratamento de cancelamento de titulos a pagar
+TEC266|Consulta de movimentos de caixa
+TEC296|Digitacao de deposito de cheques
+TEC353|Digitacao de devolucao de cheques pelo banco
+TEC355|Digitacao de troca de cheques
+TEC428|Consulta de LOG de duplicata/titulo
+TEC429|Digitacao de estorno de comissao de representante
+TEC479|Digitacao de fechamento de conta corrente comissao
+TEC492|Cadastro de cotacao de moeda
+TEC515|Alteracao de datas de movimento de caixa
+TEC533|Digitacao de envio de cheques para custodia
+TEC535|Digitacao de baixa de cheques em custodia
+TEC584|Tratamento de titulos a pagar
+TEC586|Monitoramento de aprovacao de titulos a pagar
+TEC628|Digitacao de compensacao de cheques
+TEC638|Monitoramento de PV aguardando recebimento antecipado
+TEC654|Inclusao de titulos a pagar
+TEC661|Calculo de IRRF de conta corrente comissao para representante
+TEC677|Baixa de titulos por devolucao de compra
+TEC706|Consulta/relatorio de posicao a receber por duplicata
+TEC749|Impressao de boletos para duplicatas cotacao
+TEC778|Transferencia de movimento de conta corrente comissao
+TEC802|Relacao de terceiros para provisao de marketing
+TEC834|Alteracao de carteira padrao para boleto
+TEC842|Alteracao de classificacao de custo em titulos a pagar
+TEC843|Alteracao de datas de custo em titulos a pagar
+TEC882|Exclusao de movimentos da conta corrente comissao
+TEC962|Alteracao de percentual de comissao de representante em notas fiscais
+TEP494|Reconstituicao de saldo da conta corrente comissao
+TEP585|Atualizacao de valores de titulos em moeda pelo indice do dia
+TEP701|Transferencia de movimento de terceiros para sistema local
+TEP943|Calculo de credito de fidelidade de terceiro
+TER024|Relatorio de cadastro de moedas
+TER146|Relatorio de duplicatas por carteira
+TER147|Relatorio de duplicatas/titulos para bordero
+TER193|Relatorio de movimentos de caixa
+TER212|Relatorio de devolucao/estorno de comissao de representante
+TER285|Relatorio estatistico de inadimplencias - 1
+TER287|Relatorio estatistico de inadimplencias - 2
+TER410|Relatorio de fechamento diario de caixa
+TER435|Tratamento de boletos
+TER445|Relatorio de duplicatas por ordem de Nosso Numero
+TER453|Relatorio de receitas/despesas
+TER510|Extrato de movimentos de caixa sintetico
+TER511|Relatorio de comissao de representante por topico
+TER562|Pagamento de titulos com impressao de cheques
+TER582|Relatorio de duplicatas em aberto por carteira
+TER709|Relatorio de fluxo de caixa por caixa/banco
+TER714|Consulta/relatorio de classes de provisao de marketing
+TER723|Consulta/relatorio de classes de provisao de marketing
+TER783|Impressao de ordem de deposito de notas fiscais
+TER803|Consulta/relatorio de relacionam. de terceiros p/provisao de marketing
+TER858|Relatorio de analise de despesas com provisao de marketing
+TER861|Relatorio de calculo de comissao de gerente
+TER875|Impressao de segunda via de boletos
+TER886|Relatorio de analise financeira de cliente
+TER937|Consulta/relatorio de duplicatas a receber
+TER938|Consulta/relatorio de titulos a pagar
+TER956|Consulta/relatorio de perfil para custo gerencial de fornecedor
+VA0012|Cadastro de percentuais de custo sobre venda
+VA0044|Relatorio de duplicatas com inadimplencia
+VA0050|Alteracao de data de pagamento em titulos
+VA0057|Consulta/relatorio de resumos de duplicatas e titulos
+VA0080|Consulta do resumo de contas a receber/contas a pagar
+VA0088|Alteracao de dados referente a divisao de duplicata
+VA0093|Relatorio de titulos a pagar com custo gerencial
+VA0128|Geracao de planilha de duplicatas a receber para comissao
+VA0144|Consulta/relatorio de c/c comissao de representante - 7
+VA0146|Geracao de planilha de duplicatas por topico
+VA0148|Alteracao de data de vencimento em duplicatas com impressao de boleto
+VA0156|Inclusao de titulos a pagar referente a comissao de representantes
+VA0163|Alteracao de classificacao de custo em duplicatas recebidas
+VA0166|Impressao de duplicatas
+VA0181|Recebimento de duplicatas por selecao
+VA0187|Alteracao de observacao em titulos a pagar
+VA0190|Alteracao das comissoes do cadastro de funcionarios/representante
+VA0195|Consulta/relatorio de duplicatas em aberto para cobranca
+VA0198|Extrato geral de movimentos de caixa
+VA0229|Tratamento de fechamento de cambio
+VA0247|Cadastro de administradoras de cartoes
+VA0251|Digitacao de transferencia de cartao de credito
+VA0255|Consulta / relatorio de comissao propria
+VA0272|Geracao de planilha com posicao de cheque/cartao de credito
+VA0312|Consulta/relatorio de posicao do contas a receber por faixa
+VA0321|Calculo de variacao cambial de titulos a pagar com lancamento contabil
+VA0349|Consulta de LOGs de classe de provisao de marketing
+VA0360|Cancelamento de cheque avulso
+VA0361|Estorno de transferencia de cartao de credito
+VA0376|Geracao de planilha de boletos nao enviados por e-mail
+VA0422|Geracao de planilha de previsao de credito de comissao de representante
+VA0432|Geracao de planilha de comissao de representante x provisao de marketing
+VA0461|Alteracao de data de recebimento em duplicatas
+VA0462|Alterar data de vencimento de duplicatas a receber para fluxo de caixa
+VA0467|Alteracao de dados de fornecedores referente pagamento eletronico
+VA0483|Geracao de planilha de fluxo caixa realizado por conta de custo
+VA0493|Cadastro de margem minima por topico/tipo/grupo de produto
+VA0494|Consulta/geracao de planilha de resumo de posicao financeira
+VA0505|Consulta/alteracao de proxima atividade de contato com o cliente (Duplic.)
+VA0506|Digitacao de valor de juros em duplicata
+VA0513|Digitacao de negociacao de titulo a pagar
+VA0516|Consulta de negociacoes de titulo a pagar
+VA0525|Relatorio sintetico de receitas e despesas por periodo
+VA0526|Geracao de planilha de rentabilidade por mes
+VA0527|Relatorio de recebidos por cliente
+VA0528|Pagamento de titulos por selecao
+VA0529|Relatorio de duplicatas a receber por cliente
+VA0534|Geracao de planilha de controle de recebimentos
+VA0549|Alteracao de vencimento/bom para em cheque/cartao de credito
+VA0551|Emissao de boleto para cliente pagador terceiro
+VA0556|Solicitacao de baixa de duplicata em cobranca eletronica(CEF)
+VA0559|Relatorio de titulos a pagar em aberto por vencimento
+VA0561|Relatorio de duplicatas a receber em aberto com ultimo contato
+VA0574|Relatorio diario de movimentacao financeira
+VA0579|Monitoramento de agendamentos aguardando pagamento de instrumentacao
+VA0587|Baixa de duplicatas descontadas (desconto de duplicata bancario)
+VA0590|Controle de conta corrente de adiantamento
+VA0609|Geracao de planilha de duplicatas a receber para comissao por representante
+VA0620|Tratamento de provisao de marketing antecipada de cirurgia realizada
+VA0624|Estorno de lancamento do c/c comissao
+VA0645|Alteracao de indicador de duplicatas a receber para certo/incerto
+VA0682|Impressao de recibo de duplicatas
+VA0687|Consulta/relatorio de resumo financeiro mensal
+VA0698|Tratamento de cancelamento de duplicatas a receber
+VA0729|Alteracao de observacao em duplicatas a receber
+VA0743|Consulta/relatorio de previsao de fluxo de caixa por grupo de custo
+VA0745|Consulta/relatorio de previsao de fluxo de caixa por classificacao de custo
+VA0757|Importacao/relacionamento de dados DDA
+VA0769|Geracao de movimento de conta corrente de comissao para diretores
+VA0784|Digitacao de valor de juros em titulo
+VA0793|Geracao de demonstrativo de faturamento
+VA0820|Cadastro de comissao de representante para vale/PV
+VA0824|Geracao de planilha de conferencia de saldo contabil com VS|CONTABIL
+VA0838|Envio de e-mail de cobranca para clientes (Regua de cobranca)
+VA0845|Alteracao de caixa em movimento de caixa
+VAC054|Alteracao de classificacao de custos em movimento de caixa
+VAC227|Alteracao de historico de movimentos de caixa
+VAC300|Lancamento e estorno de provisao de marketing
+VAC377|Consulta/relatorio de comissao de representante
+VAC385|Exclusao do ultimo fechamento de caixa
+VAC841|Estorno de movimento de caixa
+VAR186|Extrato de conta corrente comissao de representante
+IN0522|Consulta de LOGs de alteracao de registro
+IN0526|Cadastro de tributacoes municipais para NFS-e
+LF0006|Manutencao de codigo fiscal de operacao (CFOP)
+LF0011|Cadastro de clientes/fornecedores
+LF0017|Consulta/relatorio de notas fiscais de saida por periodo
+LF0018|Consulta/relatorio de notas fiscais de entrada por periodo
+LF0047|Consulta/relatorio de valores acumulados por CFOP
+LF0062|Consulta/relatorio de notas fiscais de saida por destinatario
+LF0063|Consulta/relatorio de notas fiscais de entrada por emitente
+LF0079|Consulta/relatorio de totalizacao de NF por CFOP/CST de PIS/COFINS/ICMS
+LF0124|Conferencia de totais de notas fiscais x itens
+LF0138|Cadastro de municipios para GIA eletronica
+LF0153|Consulta/relatorio de codigos de NCM
+LF0164|Cadastro de dados de exportacoes de notas fiscais de saida
+LF0190|Verifica numeracao de notas
+LF0500|Consulta de LOGs de execucao de programas
+LF0505|Cadastro de codigos de NCM
+LF0506|Lancamento de Guias de Recolhimento - GNRE
+LF0509|Relatorio de saidas por destinatario/NCM
+LF0510|Consulta de LOGs de alteracoes com notas fiscais
+LF0511|Monitoramento de autorizacao de NF-e em contingencia
+LF0514|Cadastro de inutilizacao de numeros de NF-e
+LF0523|Digitacao de notas fiscais de entrada de servicos tributados de ICMS
+LF0528|Cadastro de planos de contas contabeis
+LF0530|Cadastro de apuracoes de ICMS-ST por UF
+LF0531|Relatorio de credito de ativo imobilizado
+LF0532|Digitacao de documentos de entrada de servicos
+LF0533|Cadastro de outros documentos
+LF0535|Manutencao de documentos de entrada de servicos
+LF0536|Consulta/relatorio de planilha contabil
+LF0537|Cadastro de operacoes com cartoes de credito/debito
+LF0539|Geracao de arquivo de integracao fiscal p/software contabil (Leiaute EFD)
+LF0540|Consulta/relatorio de documentos com inconsistencia
+LF0555|Tratamento de documentos de entrada
+LF0556|Consulta de registro de inventario - Modelo 7
+LF0557|Exportacao de servicos tomados para Giss Online
+LF0560|Cadastro de unidade de medida
+LF0562|Apuracao de PIS/COFINS
+LF0565|Cadastro de substituicao tributaria por NCM
+LF0566|Tratamento de FCI (ficha de conteudo de importacao)
+LF0571|Controle de aproveitamento de credito sobre estoque de abertura
+LF0574|Monitoramento de geracao e de entrega de EFD
+LF0576|Cadastros de tipos de observacoes/codigos de ajustes
+LF0577|Digitacao de observacoes(ajustes) por nota fiscal
+LF0578|Totalizacao de documento de servicos
+LF0582|Alteracao de PIS/COFINS em itens de notas fiscais de entrada
+LF0583|Cadastro de codigo especificador da substituicao tributaria (CEST)
+LF0584|Cadastro de inventario por motivo especial
+LF0586|Consulta de diferenciais de aliquotas das operacoes (DIFAL)
+LF0587|Cadastro lancamentos contabeis automaticos
+LF0588|Cadastro de parametrizacao para lancamentos contabeis automaticos
+LF0589|Consulta entradas interestaduais de mercadoria importada tributada de ICMS
+LF0591|Geracao de lancamentos contabeis por documento
+LF0592|Consulta documentos contabilizados e seus lancamentos
+LF0593|Cadastro de receitas para Simples Nacional
+LF0594|Cadastro de tabelas de faixas de aliquotas para Simples Nacional
+LF0595|Apuracao de partilha de Simples Nacional
+LF0596|Parametrizacao para associacao automatica de contas contabeis em documentos
+LF0597|Manutencao de contas contabeis em documentos
+LF0599|Tratamento de recebimentos p/apuracao EFD (regime de caixa)
+LF0600|Cadastro de aliq. p/aproveitamento de credito de SIMPLES NACIONAL
+LF0601|Alteracao  de municipio de origem/destino em servico de transporte
+LF0602|Manutencao de classes de operacao para EFD Pernambuco
+LF0603|Solicita exclusao de lancamentos contabeis
+LF0604|Confirma exclusao de lancamentos contabeis
+LF0606|Dados complementares de retencao de contribuicao previdenciaria (INSS)
+LF0608|Movimentacao de transferencia de codigo de produto de estoque escriturado
+LF0609|Cadastro de excecoes de tributacao de ICMS para NCM/cliente
+LF0611|Cons./processamento de antecipacao de ICMS em operacoes de entrada interest.
+LF0616|Juncao de arquivos EFD
+LF0619|Copia de arquivos XML/PDF de notas fiscais para pasta especifica
+LF0623|Regime especial por recolhimento efetivo
+LF0628|Gerar guia GNRE para DIFAL
+LF0631|Cadastro de dados para reforma tributaria
+LFC013|Cadastro de mensagens de apuracao
+LFC015|Digitacao de notas de saida
+LFC016|Digitacao de notas de entrada
+LFC019|Manutencao de notas fiscais de saida
+LFC126|????????????????????????????????????????????????????????????????????????????
+LFC143|Cadastro de codigo de subitens
+LFC228|Consulta/Manutencao de situacao tributaria diversas
+LFC243|Correcao de apontamento de estoque escriturado
+LFP140|Preparacao de arquivos para GIA eletronica
+LFP149|????????????????????????????????????????????????????????????????????????????
+LFP168|Exportacao de notas fiscais para CONTIMATIC
+LFP184|Exportacao de dados para FOLHAMATIC
+LFP185|Exportacao de dados para CORDILHEIRA
+LFP201|Exportacao de dados para PROSOFT
+LFP202|Exportacao de dados para DOMINIO
+LFP208|Geracao de EFD Fiscal
+LFP210|Geracao de EFD Contribuicoes
+LFP224|Resumos de DIPJ
+LFP234|Gera registros para DIME
+LFP236|Gera texto para DAPI-MG
+LFP242|Gera eventos para EFD-Reinf
+LFR008|Consulta/relatorio de situacao de mercado para DIPI
+LFR012|Consulta de clientes/fornecedores
+LFR014|Consulta de mensagens e valores para apuracao
+LFR021|Relatorio de emitentes do Livro Fiscal
+LFR022|Resumo DIPI de entradas por Fornecedor/codigo do IPI
+LFR023|Resumo DIPI de saidas por Cliente/codigo do IPI
+LFR026|Geracao do registro de saida
+LFR029|Geracao do registro de entrada
+LFR033|Resumo de apuracao do ICMS (entrada/saida)
+LFR034|Resumo de apuracao do IPI (entrada/saida)
+LFR036|Emissao de DIPI (entradas)
+LFR039|Resumo de demonstrativos de registro magnetico
+LFR042|Relatorio de produtos de entrada para conferencia de IPI
+LFR043|Consulta de CFOP
+LFR044|Impressao do verso da GIA de ICMS
+LFR045|Relatorio de operacoes interestaduais mensais
+LFR053|Relatorio de produtos de saida para conferencia de IPI
+LFR061|Relatorio de posicao diaria de ICMS/IPI
+LFR064|Relatorio de operacoes por unidade da federacao
+LFR074|Relatorio de apuracoes de ICMS
+LFR080|Relatorio de apuracoes de IPI (simplificado)
+LFR089|Relatorio de notas fiscais alteradas
+LFR092|Relatorio auxiliar da DIPAM de entrada (para cidade)
+LFR094|Relatorio de apuracoes por estabelecimento
+LFR102|Relatorio de conferencia de notas fiscais de entrada e saida
+LFR103|Impressao de termo de abertura e encerramento
+LFR105|Impressao de termos para registros de saida
+LFR106|Impressao de termos para registros de apuracao de ICMS
+LFR107|Impressao de termos para registros de apuracao de IPI
+LFR110|Relatorio de notas fiscais por aliquota/CFOP/data
+LFR123|Relatorio auxiliar da DIPAM de saida (para cidade)
+LFR127|????????????????????????????????????????????????????????????????????????????
+LFR128|Relatorio de notas fiscais de entrada por CFOP e por aliquota
+LFR178|Relatorio de itens de entrada por classificacao de IPI
+LFR186|Consulta/relatorio de diferencas de notas fiscais de entrada c/produtos
+LFR188|Consulta/relatorio de diferencas de notas fiscais de saida com produtos
+LFR192|Manutencao de notas fiscais de entrada
+LFR204|Consulta/impressao de inventario mensal
+LFR212|Manutencao de notas fiscais de entrada de servicos tributadas de ICMS
+TE0094|Cadastro de tipos de tributacao de produtos
+TE0500|Complementacao de dados fiscais em notas fiscais de entrada
+TE0590|Atualizacao de dados do cliente em notas fiscais
+TE0690|Conferencia de tributacao de produto pelo NCM
+TE0949|Conferencia de tributacao de produtos por NCM
+TE0967|Alteracao de tributacao de produto
+TEC978|Preparacao de remessa para emissao de notas fiscais de servico eletronicas
+TEC979|Processamento de retorno de emissao de notas fiscais de servico eletronicas
+TEP458|Exportacao de notas fiscais para o livro fiscal
+TER874|Relatorio de clientes com problemas de CNPJ, IE e SUFRAMA
+VA0019|Consulta de movimentos fiscais de produtos
+VA0118|Digitacao de notas fiscais para GNRE/GARE
+VA0120|Cadastro de relacionamentos com conta contabil
+VA0147|Geracao de planilha de inventario fiscal/saldo fisico
+VA0237|Geracao de lancamentos contabeis de movimentos financeiros
+VA0284|Consulta de totais de saldo fisico e inventario fiscal mensal
+VA0335|Alteracao de tipo de operacao fiscal p/notas fiscais de vale por cliente
+VA0393|Alteracao de dados de tributacao de produto
+VA0442|Relatorio das configuracoes fiscais das operacoes
+VA0477|Consulta/relat.de movimentos de saida/entrada p/transf.de codigo p/contab.
+VA0489|Alteracao de CEST no cadastro de produtos
+VA0543|Geracao de planilha de PIS e COFINS por recebimentos de duplicatas
+VA0604|Cadastro simplificado de operacao fiscal
+VA0630|Tratamento de ICMS cobrado anteriormente por substituicao tributaria
+VA0679|Consulta de precos maximos para consumidor de produtos tipo medicamento
+VA0699|Cadastro de codigo identificador
+VA0808|Cadastro de grupo tributario para produtos
+VAC041|Consulta/relatorio de registros de controle modelo P3 - RCPE
+VAC280|Geracao de planilha de comparacao de estoque fisico x saldo fiscal
+VAC289|Processamento de retorno de lote de RPS
+VAR096|Relatorio de recolhimento de ICMS ST
+VAR111|Relatorio de verificacao de tributacao de NCM
+IN0505|Cadastro de motoristas para MDF-e
+IN0528|Cadastro de veiculos para MDF-e
+LF0554|Impressao de cartas de correcao eletronica - CC-e
+LF0569|Cadastro de MDF-e
+LF0570|Monitoramento de emissao/inclusao de eventos com MDF-e
+TE0157|Cadastro de mensagens
+TE0208|Digitacao de entrega de notas fiscais ao cliente
+TE0209|Relatorio de entrega de notas fiscais aos clientes
+TE0211|Consulta/relatorio de notas fiscais canceladas/devolvidas
+TE0220|Consulta de entrega de notas fiscais ao cliente por funcionario
+TE0232|Relatorio de notas fiscais por plano de pagamento
+TE0263|Inclusao de protocolos de entrega
+TE0264|Impressao de protocolo de entrega
+TE0265|Consulta/relatorio de protocolos de entrega
+TE0317|Impressao de notas fiscais de remessa para conserto externo
+TE0415|Monitoramento de emissao de notas fiscais/faturamento
+TE0503|Relatorio de notas fiscais - 1
+TE0523|Tratamento de notas fiscais com retorno obrigatorio
+TE0537|Relatorio de notas fiscais - 3
+TE0552|Monitoramento de notas fiscais de remessa de vales
+TE0608|Consulta de notas fiscais por paciente
+TE0668|Impressao de notas fiscais de remessa para troca em garantia
+TE0689|Relatorio de notas fiscais por representante/medico/hospital
+TE0727|Impressao de certificado de itens utilizados
+TE0728|Monitoramento de notas fiscais com devolucao obrigatoria
+TE0832|Monitoramento de notas fiscais de importacao p/notas fiscais de complem.
+TE0940|Relatorio de notas fiscais - 2
+TEC170|Digitacao de notas fiscais de entrada manuais
+TEC171|Digitacao de notas fiscais de saida manuais
+TEC203|Exclusao de preparacao de notas fiscais nao emitidas
+TEC222|Consulta de imagem de notas fiscais saida/devolucao
+TEC238|Preparacao de notas fiscais
+TEC241|Preparacao de notas fiscais de PV
+TEC244|Preparacao de notas fiscais de cobranca de contrato de locacao
+TEC338|Exclusao de preparacao de notas fiscais de conserto/troca em garantia
+TEC507|Geracao de imagens de notas fiscais por e-mail
+TEC526|Cancelamento de notas fiscais de entrada/saida
+TEC538|Alteracao de representante em nota fiscal
+TEC542|Impressao de notas fiscais de saida para complemento
+TEC589|Alteracao de carteira em notas fiscais ja preparadas
+TEC591|Impressao de notas fiscais de entrada para complemento
+TEC651|Recebimento de protocolo digital
+TEC895|Impressao de notas fiscais de venda
+TEC896|Impressao de notas fiscais de remessa/retorno de vales
+TER205|Relatorio de preparacao de notas fiscais
+TER245|Impressao de notas fiscais
+TER487|Consulta de imagem de notas fiscais saida/devolucao
+TER653|Consulta/relatorio de protocolo digital
+TER768|Certificado de itens utilizados em vale
+VA0065|Alteracao de mensagens automaticas para notas fiscais
+VA0075|Impressao de notas fiscais de devolucao para fornecedor
+VA0125|Relatorio de notas fiscais com devolucao no periodo
+VA0153|Impressao de INVOICE - Richard Wolf
+VA0245|Relatorio de itens de notas fiscais
+VA0308|Geracao de planilha com notas fiscais de entrada/saida
+VA0339|Importacao de XML para notas fiscais de retorno de vale
+VA0353|Consulta de notas fiscais de importacao
+VA0383|Impressao de preparacao de notas fiscais
+VA0391|Consulta de texto em dados adicionais de nota fiscal
+VA0487|Alteracao de desconto por item em lista de precos
+VA0488|Alteracao de descricao de prod.p/emissao de nota fiscal cobranca de vale
+VA0495|Digitacao de desconto na NF por item
+VA0509|Monitoramento de NF para complemento de cobranca de cirurgia
+VA0521|Geracao de planilha de notas fiscais de remessa e retorno
+VA0572|Geracao de planilha com movimentacao de NF por Vale Permanente
+VA0584|Inclusao de informacoes de nota fiscal de sistema externo
+VA0594|Alteracao de descricao de prod.p/emissao de orcamento/nota fiscal de PV
+VA0614|Cadastro de beneficio fiscal por mensagem
+VA0615|Geracao de email com DANFEs para envio para cliente
+VA0644|Inclusao de informacoes de NF de cobranca do fornecedor logistica consignada
+VA0658|Monitoramento de devolucao de notas fiscais por cirurgia
+VA0667|Geracao de planilha de notas fiscais de saida c/dados da compra dos produtos
+VA0752|Inclusao de informacoes de nota fiscal do SAP
+VA0759|Cadastro de mensagem por cliente/plano de saude para NF de cobranA§a
+VA0781|Monitoramento de notas fiscais de remessa de vales por depositante
+VA0787|Importacao/geracao de extrato de movimento de NF do depositante
+VA0822|Monit.de emissao de NF ref.recebimento de venda p/instituicao governamental
+VA0831|Geracao de planilha de vales aguardando nota fiscal de retorno simbolico
+VAC179|Impressao de notas fiscais referente a outras saidas
+VAC370|Cancelamento de notas fiscais de entrada de importacao
+VAC482|Alteracao de indicador de nota fiscal para licitacao
+VAC605|Tratamento de pedido para transporte
+VAC606|Impressao de notas fiscais de retorno de transporte
+LF0538|Importacao de dados para o Livro Fiscal
+LFP245|Inicia a execucao do Software VSNFe no servidor
+VA0325|Exportacao de dados cadastrais para filiais
+VA0369|Exportacao de arquivo com NF para Porto Seguro (AverbTransWeb)
+VA0399|Exportacao de produto/cliente - Portal de vendas
+VA0403|Tratamento de inclusao de PV recebidos - Portal de vendas
+VA0421|Preparacao de inclusao de PV recebidos - Portal de vendas
+VA0433|Geracao de planilha para exportacao para BI
+VA0457|Exportacao de dados - Portal de vendas
+VA0514|Exportacao de informacoes de vendas para a Allergan
+VA0530|Exportacao de dados para sistema da OpenText
+VA0557|Exportacao de dados para CRMZEN
+VA0595|Exportacao de dados para o MV
+VA0596|Importacao de dados do MV
+VA0621|Exportacao de dados de duplicatas a receber para o MXM
+VA0628|Geracao de planilha de rastreabilidade para Stryker - ORTOPEDIA
+VA0637|Geracao de planilha de rastreabilidade para Stryker - NEUROLOGIA
+VA0640|Exportacao para Sales Report - Arthrex
+VA0662|Geracao de planilha de saldo por estabelecimento - Arthrex
+VA0664|Importacao de dados do VS|GESTAO
+VA0669|Exportacao de dados de cirurgia para Area externa
+VA0670|Importacao de dados de cirurgia de Area externa
+VA0704|Exportacao de dados de consumo para Lecom
+VA0705|Importacao de produtos/lotes do VS|INDUSTRIAL
+VA0706|Monitoramento para sincronizacao de NFe VS|OPME x DATASUL-TOTVS
+VA0709|Exporta dados para BI com base em planilha
+VA0710|Cadastro de percentuais por data/familia
+VA0712|Exportacao dados para Sankhya
+VA0713|Exportacao de dados para GTPlan
+VA0718|Tratamento de consumo de agendamentos do depositante (API VS|OPME)
+VA0733|????????????????????????????????????????????????????????????????????????????
+VA0734|????????????????????????????????????????????????????????????????????????????
+VA0735|Sincronizacao com a API VS|OPME
+VA0737|Tratamento de inclusao de PV recebidos - Portal Pharmalink
+VA0746|Exportacao de dados para Fluxo de Caixa Online
+VA0747|Exportacao de vendas para GMDH Streamline
+VA0755|Cadastro de tipos de anexos/requisitos
+VA0764|Sincronizacao com a API SAP (Orchestra)
+VA0765|Monitoramento de vales aguardando retorno SAP
+VA0774|Sincronizacao com a API de orcamentos
+VA0775|Sincronizacao com a API VS|CONNECT
+VA0777|Integracao com plataforma de cotacoes
+VA0780|Exportacao de dados para Protheus
+VA0786|Liberar registro consumo em agendamento de 3pl
+VA0791|Exportacao de produtos para Declaracao Unica de Importacao(DUIMP)
+VA0798|Monitoramento de notas fiscais com divergencia retornadas do SAP
+VA0806|Exportacao de dados para Coloplast
+VA0812|Monitoramento de pedidos retornados do SAP com erro de integracao
+VA0814|Exportacao de dados para VS|PRATICS
+VA0823|Exportacao de dados de cobranca para Neofin
+VA0825|Cadastro de funcionarios para copia de e-mail de RPA
+VA0828|Exportacao de dados para API VS|OPME
+VA0830|Upload de planilhas de faturamento SAP
+VA0835|Exportacao de dados de notas fiscais para sistema externo
+VA0843|Solicitacao de emissao de notas fiscais no DATASUL-TOTVS
+VA0846|Digitacao de termo de adesao ao Health Mercantil
+VAC313|Exportacao de planilha de produtos para MXM
+VAC328|Importacao de dados cadastrais da matriz
+VAC400|Importacao de PV - Portal de vendas
+VAC638|Exportacao de dados para Danone
+VAC643|Exportacao de dados para MEDTRONIC
+VAC665|Exportacao Sales Out - Smith & Nephew
+VAC666|Exportacao de dados para Manager Saude - Bionexo
+VAC668|Exportacao de dados para BBraun
+VAC683|Exportacao de dados para Neogrid
+VAC692|Exportacao de dados para Abbott
+VAC700|Exportacao de dados p/IQVIA
+VAC716|Exportacao de dados p/IQVIA - 2
+VAC811|Monitoramento de notas fiscais retornadas do SAP com erro de integracao
+VM0136|Monitoramento de documentos enviados para assinatura digital
+IN0132|Consulta de nivel de autoridade e senha de programas
+IN0524|Verificacao de niveis de autoridade por usuarios x funcionarios x programas
+TE0016|Cadastro de funcionarios
+TE0058|Consulta/relatorio de cadastro de funcionarios
+TE0426|Consulta de LOGs diversos
+TE0784|Cadastro de departamentos e setores de funcionario
+TE0799|Consulta de funcionarios/subordinados
+TEC786|Consulta/relatorio de departamentos e setores de funcionario
+VA0108|Cadastro de permissoes de funcionario
+VA0208|Alteracao do valor maximo para emissao de notas fiscais de remessa
+VA0323|Parametros comerciais
+VA0417|Consulta de LOGs de pedido de compra
+VA0426|Consulta de senha de tipo de saida/entrada (TV)
+VA0438|Consulta de senhas parametrizadas
+VA0471|Alteracao de informacoes cadastrais dos funcionarios
+VA0736|Monitoramento de upload de anexos para nuvem
+VAC213|Alteracao de ultimo numero de nota fiscal emitida
+VM0012|Relatorio de modulos e tarefas
+VM0105|Cadastro de programas para os usuarios
+VM0109|Cadastro de usuarios
+VM0110|Cadastro de impressoras por usuarios
+VM0111|Cadastro de impressoras
+VM0113|Cadastro de procedimentos de envio de notificacoes
+VM0115|Cadastro de modulos para usuarios
+VM0121|Consulta de programas dos usuarios
+VM0124|Inativacao de programas nao utilizados dos usuarios
+VM0125|Cadastro de feriados
+VM0127|Consulta de acessos dos usuarios ao Sistema
+VM0129|Consulta de LOG do cadastro dos usuarios
+VM0131|Criador de instalador THINCLIENT
+VM0134|Consulta dicionario do CAEP
+VM0135|Consulta de historico de acessos ao Sistema
+VMC025|Cadastro de contas de e-mail
+VMC026|Cadastro de conta de e-mail para usuario
+VMC037|Consulta de utilizacao de licencas do banco de dados
+VMR010|Relatorio de cadastros de usuarios
+VMR023|Consulta/relatorio de impressoras por usuario
+AF0003|Cadastro de contas contabeis
+AF0039|Cadastro de tipo de bens
+AF0041|Cadastro de responsaveis
+AF0043|Cadastro de local de uso
+AF0045|Consulta simplificada de bens
+AF0501|Cadastro de tipos de baixa de bens
+AF0502|Consulta de baixas de bens
+AF0503|Consulta de depreciacoes de bens
+AFC002|Cadastro de indices
+AFC004|Cadastro de bens
+AFC005|Cadastro/consulta de baixa de bens
+AFC007|Consulta de saldo de bens
+AFC022|Consulta de bens por conta
+AFC023|Exclusao de indices por data
+AFC024|Alteracao automatica de conta contabil
+AFC027|Alteracao percentual de depreciacao por conta
+AFC056|Exportacao de depreciacao bens para contabilidade
+AFP006|Calculo de correcao monetaria e depreciacao
+AFP032|Juncao de bens de um mesmo ano
+AFP033|Correcao de indices pela data de aquisicao
+AFP034|Verificacao de informacoes complementares com bens
+AFP035|Processamento para fechamento anual
+AFP038|Estorno de fechamento anual
+AFR008|Relatorio de contas
+AFR009|Relatorio analitico de bens
+AFR010|Relatorio sintetica de bens
+AFR011|Relatorio do cadastro de indices
+AFR012|Relatorio da tabela de indices
+AFR013|Resultado de correcao monetaria e depreciacao mensal
+AFR014|Demonstrativo mensal de correcao monetaria
+AFR015|Demonstrativo mensal de depreciacao
+AFR016|Resultado de correcao monetaria
+AFR017|Resultado da depreciacao
+AFR018|Relatorio de bens com saldo
+AFR020|Relatorio da posicao por bem
+AFR021|Ficha de ativo fixo
+AFR025|Relatorio da previsao de baixas
+AFR026|Razao auxiliar - mensal/anual
+AFR028|Razao auxiliar modelo 2 - correcao monetaria
+AFR029|Razao auxiliar modelo 2 - depreciacao
+AFR030|Resultado da correcao monetaria - 2
+AFR036|Resultado de correcao monetaria e depreciacao anual
+AFR040|Consulta/relatorio de tipos de bens
+AFR042|Consulta/relatorio de responsaveis
+AFR044|Consulta/relatorio de local de uso
+AFR048|Relatorio de inventario de bens
+AFR049|Relatorio de baixa de bens por periodo
+LF0527|Associacao de itens de notas fiscais a ativo imobilizado
+LF0529|Cadastro de bens ou componentes do ativo imobilizado
+LF0544|Impressao do CIAP do bem - Modelo D
+LF0558|Credito de PIS/COFINS sobre depreciacao de bens de ativo imobilizado
+LF0564|Inclusao de bens no Ativo Fixo
+LF0567|Baixa de bens do Ativo Fixo
+LF0613|Inclusao de bens para Ativo/CIAP por planilha padrao
+LFC232|Verifica relacionamento entre itens de entrada x bens
+LFC233|Verifica relacionamento de bens do Ativo Fixo e do Livro Fiscal
+AFR047|Consulta de bens (arquivo morto)
+BCC004|Cadastro de instrucoes de cobranca/ocorrencia
+BCC014|Cadastro de instrucoes de pagamento/ocorrencia
+BCR005|Consulta/relatorio de instrucao de cobranca/ocorrencia
+BCR015|Consulta/relatorio de instrucao de pagamentos/ocorrencias
+CFR010|Relatorio de custos por periodo
+IN0038|Cadastro de aliquotas das Unidades federativas
+IN0096|Cadastro de bancos (Camaras de compensacao)
+IN0501|Envio de e-mail referente a retorno de NF-e PMSP
+IN0523|Consulta de LOG de alteracoes de paramentros
+IN0529|Cadastro de URL para consulta SINTEGRA
+INC008|Parametro de conferencia de CEP
+INC018|Parametro de ultimo numero de contato incluso
+INC037|Cadastro de tipos de zonas fiscais
+INC054|Cadastro de arquivos CEP corporativos
+INC063|Cadastro de senhas e niveis de autoridade para programas
+INC079|Parametro de valor de tabela para fretes calculados automaticamente
+INC091|Parametro de ultimo numero de endereco incluido
+INP049|Processo de conversao de arquivo CEP TXT para corporativo
+INP053|Consulta de arquivos de CEP corporativos
+INR097|Consulta/relatorio de camaras de compensacao
+LF0158|Cadastro de servicos de transportes de combustivel
+LF0503|Calculo de substituicao tributaria de mercadoria
+LF0507|Cadastro de paises
+LF0508|Parametros do NFe
+LF0516|Cadastro de situacoes tributarias diversas
+LF0517|Cancelamento de NF-e de entrada propria
+LF0518|Cancelamento de NF-e no site e inclusao no Sistema
+LF0520|Cadastro de inventarios
+LF0534|Relatorio de notas para exportar para outros sistemas
+LF0572|Montagem de chave de acesso da NFe
+LF0610|Cadastro de sites para consulta de NFe, NFCe e MDF-e
+LF0615|Cadastro de bandeiras de cartao / meios de pagamento
+LFC007|Cadastro de situacao de mercado para DIPI
+LFC070|Cadastro de tabelas de mensagens
+LFC112|Alteracao de dados de notas fiscais de saida (chave)
+LFC122|Cad.de reg.magneticos p/cupons fiscais
+LFC144|Cadastro de ocorrencias com IE substituto e substituido
+LFC161|Cadastro de grupo de CFOP para resultado de DIPJ
+LFC176|Parametro de REDF
+LFP041|Geracao de registro magnetico para distrito federal
+LFP116|Processo de alteracao de inscricao estadual
+LFP134|Importacao de notas de saida para o Livro Fiscal
+LFP136|Importacao de notas de entrada para o Livro Fiscal
+LFP155|Manutencao de inventarios
+LFP160|Exportacao de notas fiscais de saida para sistema EFPH-SC
+LFP170|Juncao de registros para REGMAG
+LFP171|Desmembramento de registro tipo 50 do REGMAG
+LFP177|Geracao de arquivo texto para REDF
+LFP189|Exportacao de dados para DATA CEMPRO
+LFP193|Preparacao de notas fiscais para reenviar para REDF
+LFP194|Cadastro de parametros atraves de empresa base
+LFP195|Verificacao de totalizacao de notas fiscais de entrada
+LFP196|Verificacao de totalizacao de notas fiscais de saida
+LFP198|Exporta Dados para SUPERSOFT
+LFP199|Exportacao de dados para ASPLAN
+LFP200|Exportacao de dados para BUDDYWIN
+LFP213|Importacao de notas fiscais de servico e outros documentos
+LFP226|Exportacao de dados para PROSOL
+LFP227|Exportacao de dados para ALTERDATA
+LFP241|Gera SEF / eDOC (EFD Pernambuco)
+LFR010|Consulta de produtos/mercadorias
+LFR024|Geracao de GI-ICMS de entrada
+LFR025|Geracao de GI-ICMS de saida
+LFR046|Relatorio de operacoes interestaduais trimestrais
+LFR066|Relatorio de notas fiscais de saida para conferencia
+LFR071|Relatorio de tabela de mensagens
+LFR100|Relatorio de acumulacao por CFOP e por UF
+LFR114|Impressao de recibo de entrega de arquivo magnetico
+LFR132|Impressao de GINTER
+LFR248|Manutencao de notas fiscais de entrada de importacao
+TE0012|Geracao de planilha de fluxo de caixa
+TE0091|Manutencao de dados de arquivos
+TE0148|Cadastro de grupos para fluxo de caixa
+TE0530|Cadastro de tipo de documentos
+TE0596|Impressao de pre-vale
+TE0680|Cadastro de tipos de movimento de estoque
+TE0721|Cadastro de endereco de produtos por local de armazenagem
+TE0853|Cadastro de tipos de movimento de lote
+TE0854|Consulta/relatorio de tipos de movimento de Lote
+TEC014|Parametros do Sistema
+TEC038|Conferencia de quantidade do estoque e lote de produto
+TEC052|Manutencao de inventarios mensais
+TEC110|Manutencao de notas fiscais
+TEC459|Cadastro de tipos de venda
+TEC508|Consulta de reserva de produto
+TEC516|Impressao de notas fiscais de retorno de demonstracao
+TEC789|Correcao de pedido pendente em produto
+TEP033|Fechamento mensal do estoque
+TEP152|Conferencia de conjunto e seus lotes
+TEP167|Exclusao de PV aguardando confirmacao
+TEP328|Conferencia de reserva de produtos
+TEP430|Alteracao de descricao do produto de minusculo para maiusculo
+TEP564|Tratamento de cadastro de produtos
+TEP656|Correcao de kardex pelo estoque atual
+TEP674|Geracao de planilha com e-mail de cliente
+TEP907|Solicitacao de compra de produto abaixo do minimo
+TEP947|Execucao de tarefas agendadas
+TEP994|Ajuste de localizacao de anexos para novas empresas
+TER132|Impressao de etiquetas para produto com quantidade
+TER839|Impressao de etiquetas para armazenamento de produtos
+TER966|Relatorio diario de reposicao de produto movimentado
+VA0068|Cancelamento automatico de vales
+VA0116|Cadastro de funcionarios
+VA0122|Geracao de arquivo texto de movimento de caixa x conta contabil
+VA0123|Transferencia de produtos em uso para fora de uso
+VA0207|Processamento de rastreabilidade externa
+VA0235|Consulta de saldos fiscais de produtos
+VA0271|Impressao de etiquetas de enderecamento de produtos
+VA0279|Transferencia de codigo contabil
+VA0292|Bloqueio/desbloqueio de movimentacoes do estoque no Sistema
+VA0333|Cadastro de nao conformidade
+VA0342|Conferencia de saldo fisico x saldo fiscal
+VA0439|Monitoramento de cobranca de Home Care
+VA0474|Relatorio de clientes de faturamento X clientes particular
+VA0585|Cadastro de URL para consulta de CRM
+VA0586|Cancelamento automatico de vale de recomposicao aguardando separacao
+VA0600|Inclusao de vales para cobranca (Especial)
+VA0603|Cadastro de relacionamento de documentos/movimentos com CFOP
+VA0686|Exportacao de dados para WMS - Inovatech
+VA0690|Geracao de arquivo de nota fiscal para rearmazenagem para WMS
+VA0691|Monitoramento de troca de tipo de estoque no WMS - Inovatech
+VA0761|Monitoramento de notas fiscais aguardando gravacao no Livro Fiscal
+VA0789|Consulta de notas fiscais retornadas do SAP
+VA0997|Emissao de etiquetas com base em planilha
+VAC021|Auxiliar para implantacao de saldo fiscal de produtos
+VAC034|Alteracao de controle de lote em produtos
+VAC045|Consulta/relatorio do saldo fiscal de produtos
+VAC056|Geracao de movimentos fiscais de produtos para nota fiscal
+VAC066|Inclusao de movimentos fiscais de produtos
+VAC115|Manutencao de inventario mensal de produtos de terceiro em nosso poder
+VAC322|Inclusao de lotes em instrumentais
+VAC324|Geracao de planilha de diferencas entre inventario fiscal/saldo fisico
+VAP031|Geracao de arquivos texto de notas fiscais de entrada/saida e lotes
+VAP036|Verificacao de notas fiscais do TE no LF
+VAP084|Eliminacao de acentuacao de cadastros
+VAP464|Processamento auxiliar do fechamento mensal do estoque
+VAP800|Teste de velocidade de comunicacao
+VAR114|Relatorio comparativo de inventarios fisicos
+VM0104|Cadastro de programas
+VM0106|Cadastro de arquivos do Sistema
+VM0107|Cadastro de empresas do Sistema
+VM0108|Relatorio de arquivos do Sistema
+VM0118|Relacao de duplicidade de programas
+VM0120|Cadastro de palavras chaves do Sistema
+VMC020|Consulta de arquivos do Sistema
+VMC024|Bloqueio/desbloqueio de acesso ao Sistema
+VMC030|Parametros de uso do sistema
+VMC031|Consulta/relatorio de LOGs de usuarios
+VMC036|Consulta de utilizacao do sistema
+VMC122|Parametros de uso do cliente
+VMC123|Teste de tarefa agendada
+VMP038|Execucao de backup de dados para homologacao de carteira bancaria
+VMP507|Verificacao de estrutura de arquivos (DAT)
+VMP900|Executa rotinas especiais ou auxiliares
+VMR011|Relatorio de cadastro de programas
+VMR017|Relatorio de empresas cadastradas
+VMR021|Relatorio de LOGs de operadores
